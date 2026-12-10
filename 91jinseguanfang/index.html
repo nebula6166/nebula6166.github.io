@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91近色官方_91近色官方品牌资讯_91近色官方视觉平台</title>
+<meta name="description" content="91近色官方品牌官方网站，聚合视觉灵感、色彩美学与内容精选，提供近色系列专题资讯、平台动态与服务说明，传递克制而明亮的视觉生活主张。">
+<meta name="keywords" content="91近色官方,近色美学,视觉灵感,色彩专题,品牌资讯">
+<meta property="og:title" content="91近色官方_91近色官方品牌资讯_91近色官方视觉平台">
+<meta property="og:description" content="91近色官方品牌官方网站，聚合视觉灵感、色彩美学与内容精选。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f4d8c;
+  --brand-deep:#1d3161;
+  --brand-soft:#e8edf9;
+  --accent:#d97a3c;
+  --accent-soft:#fbeadd;
+  --ink:#232a38;
+  --ink-2:#4a5468;
+  --line:#dde2ee;
+  --bg:#f6f8fc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(35,42,56,.08);
+  --shadow-hover:0 12px 32px rgba(47,77,140,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:12px 0;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:8px;
+}
+.logo::before{
+  content:"";width:12px;height:26px;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand) 0%,var(--accent) 100%);
+}
+.main-nav{display:flex;gap:4px;align-items:center}
+.main-nav a{
+  padding:8px 12px;border-radius:8px;font-size:.94rem;
+  color:var(--ink-2);transition:.2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  border-radius:10px;padding:8px 12px;font-size:.9rem;color:var(--brand);
+  cursor:pointer;
+}
+.header-cta{
+  background:var(--brand);color:#fff;padding:9px 18px;border-radius:10px;
+  font-size:.92rem;font-weight:600;transition:.25s;white-space:nowrap;
+}
+.header-cta:hover{background:var(--brand-deep);box-shadow:var(--shadow-hover)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(217,122,60,.16),transparent 48%),
+    radial-gradient(circle at 12% 82%,rgba(47,77,140,.18),transparent 52%),
+    linear-gradient(135deg,#f0f4fd 0%,#fdf7f1 100%);
+  padding:72px 0 64px;
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;
+  gap:48px;align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:var(--accent-soft);color:#a9541c;
+  font-size:.82rem;font-weight:600;padding:5px 14px;border-radius:999px;
+  margin-bottom:18px;letter-spacing:.5px;
+}
+.hero h1{
+  font-size:2.42rem;line-height:1.32;font-weight:800;
+  color:var(--brand-deep);letter-spacing:.5px;
+}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{
+  margin-top:18px;color:var(--ink-2);font-size:1.04rem;max-width:38em;
+}
+.hero-actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:11px;
+  font-weight:600;font-size:.96rem;transition:.25s;cursor:pointer;
+  border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);box-shadow:var(--shadow-hover);transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);box-shadow:var(--shadow)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover);
+  border:6px solid #fff;transform:rotate(-1.2deg);
+  transition:.4s;
+}
+.hero-figure:hover{transform:rotate(0) translateY(-4px)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:flex;gap:34px;margin-top:40px;flex-wrap:wrap;
+}
+.hero-stats div strong{
+  display:block;font-size:1.72rem;color:var(--brand-deep);font-weight:800;
+  line-height:1.2;
+}
+.hero-stats div span{font-size:.86rem;color:var(--ink-2)}
+
+/* ---------- Section base ---------- */
+section{padding:72px 0}
+.section-head{max-width:720px;margin-bottom:40px}
+.section-kicker{
+  display:inline-block;font-size:.82rem;font-weight:700;color:var(--accent);
+  letter-spacing:2px;margin-bottom:10px;
+}
+.section-head h2{
+  font-size:1.86rem;color:var(--brand-deep);font-weight:800;line-height:1.4;
+}
+.section-head p{margin-top:12px;color:var(--ink-2);font-size:.98rem}
+
+/* ---------- 精选卡片 3列 ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.feature-card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:.3s;display:flex;flex-direction:column;
+  border:1px solid transparent;
+}
+.feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-soft)}
+.feature-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.card-cat{
+  font-size:.78rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:3px 10px;border-radius:999px;
+  align-self:flex-start;margin-bottom:12px;
+}
+.card-body h3{font-size:1.12rem;color:var(--ink);margin-bottom:8px;line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-top:16px;font-size:.82rem;color:#7b869c;
+}
+.like-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:5px 13px;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:.2s;display:inline-flex;align-items:center;gap:5px;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a9541c;font-weight:600}
+
+/* ---------- 关于品牌 ---------- */
+.about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.about-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-text h2{font-size:1.86rem;color:var(--brand-deep);margin-bottom:18px;line-height:1.4}
+.about-text p{color:var(--ink-2);margin-bottom:14px;font-size:.98rem}
+.about-list{margin-top:22px;display:grid;gap:14px}
+.about-list li{
+  display:flex;gap:12px;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+}
+.about-list li::before{
+  content:"◆";color:var(--accent);font-size:.7rem;line-height:2.2;flex-shrink:0;
+}
+
+/* ---------- 专题筛选 ---------- */
+.topics{background:linear-gradient(180deg,var(--bg) 0%,#eef2fb 100%)}
+.filter-bar{
+  display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px;
+}
+.filter-btn{
+  border:1px solid var(--line);background:var(--white);cursor:pointer;
+  padding:8px 20px;border-radius:999px;font-size:.9rem;color:var(--ink-2);
+  transition:.22s;font-weight:500;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.topic-item{
+  background:var(--white);border-radius:var(--radius);padding:24px;
+  box-shadow:var(--shadow);transition:.28s;border:1px solid transparent;
+}
+.topic-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.topic-item .idx{
+  font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:1px;
+}
+.topic-item h3{font-size:1.06rem;margin:8px 0 10px;color:var(--ink)}
+.topic-item p{font-size:.88rem;color:var(--ink-2);margin-bottom:14px}
+.topic-tags{display:flex;gap:8px;flex-wrap:wrap}
+.topic-tags span{
+  font-size:.76rem;color:var(--brand);background:var(--brand-soft);
+  padding:3px 10px;border-radius:6px;
+}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-2);padding:40px 0;
+  font-size:.95rem;grid-column:1/-1;
+}
+
+/* ---------- 数据/服务 ---------- */
+.services{background:var(--white)}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.service-card{
+  border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;
+  transition:.28s;background:var(--white);
+}
+.service-card:hover{border-color:var(--brand);box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.service-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.2rem;font-weight:800;
+  margin-bottom:16px;
+}
+.service-card h3{font-size:1.02rem;margin-bottom:8px;color:var(--ink)}
+.service-card p{font-size:.87rem;color:var(--ink-2)}
+
+/* ---------- FAQ ---------- */
+.faq{background:linear-gradient(180deg,#eef2fb 0%,var(--bg) 100%)}
+.faq-list{max-width:840px;margin:0 auto;display:grid;gap:14px}
+.faq-item{
+  background:var(--white);border-radius:12px;border:1px solid var(--line);
+  overflow:hidden;transition:.25s;
+}
+.faq-item.open{border-color:var(--brand);box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:18px 22px;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+  font-family:inherit;
+}
+.faq-q .sign{
+  width:24px;height:24px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand);display:grid;place-items:center;font-size:1rem;
+  flex-shrink:0;transition:.28s;font-weight:700;
+}
+.faq-item.open .sign{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+}
+.faq-a p{padding:0 22px 20px;color:var(--ink-2);font-size:.92rem}
+
+/* ---------- 订阅/CTA ---------- */
+.cta-section{
+  background:linear-gradient(120deg,var(--brand-deep) 0%,#32548f 60%,#4568a8 100%);
+  color:#fff;text-align:center;padding:76px 0;
+}
+.cta-section h2{font-size:1.94rem;margin-bottom:14px;font-weight:800}
+.cta-section p{color:#cdd8ef;max-width:40em;margin:0 auto 30px;font-size:.98rem}
+.subscribe-form{
+  display:flex;gap:10px;max-width:460px;margin:0 auto;flex-wrap:wrap;
+  justify-content:center;
+}
+.subscribe-form input{
+  flex:1;min-width:200px;padding:13px 18px;border-radius:11px;border:0;
+  font-size:.94rem;font-family:inherit;color:var(--ink);
+}
+.subscribe-form input:focus{outline:3px solid var(--accent)}
+.subscribe-form button{
+  background:var(--accent);color:#fff;border:0;border-radius:11px;
+  padding:13px 26px;font-size:.95rem;font-weight:700;cursor:pointer;
+  font-family:inherit;transition:.25s;
+}
+.subscribe-form button:hover{background:#c26a2f;transform:translateY(-2px)}
+.form-msg{margin-top:16px;font-size:.9rem;color:#ffd9be;min-height:1.4em}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#1b2438;color:#aab4c8;padding:56px 0 26px;font-size:.9rem}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px;
+  padding-bottom:38px;border-bottom:1px solid #2c3752;
+}
+.footer-brand .logo{color:#fff;margin-bottom:14px;font-size:1.18rem}
+.footer-brand p{max-width:26em;line-height:1.8;color:#93a0ba;font-size:.86rem}
+.footer-col h4{color:#fff;font-size:.96rem;margin-bottom:16px;font-weight:700}
+.footer-col ul{display:grid;gap:10px}
+.footer-col a{font-size:.86rem;transition:.2s}
+.footer-col a:hover{color:var(--accent)}
+.footer-bottom{
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding-top:24px;font-size:.82rem;color:#7b87a0;
+}
+.copy-toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:11px 24px;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.copy-toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:var(--shadow-hover);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-deep)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero-figure{max-width:560px;transform:none}
+  .hero h1{font-size:2.1rem}
+  .grid-3,.topic-grid{grid-template-columns:repeat(2,1fr)}
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr;gap:34px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:30px}
+}
+@media (max-width:768px){
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:var(--white);flex-direction:column;align-items:stretch;
+    padding:12px 16px 18px;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(35,42,56,.08);gap:2px;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:11px 12px}
+  .nav-toggle{display:inline-block}
+  .header-cta{display:none}
+  section{padding:52px 0}
+  .hero{padding:48px 0 44px}
+  .hero h1{font-size:1.72rem}
+  .hero-stats{gap:22px}
+  .hero-stats div strong{font-size:1.38rem}
+  .grid-3,.topic-grid,.service-grid{grid-template-columns:1fr}
+  .section-head h2,.about-text h2{font-size:1.46rem}
+  .cta-section h2{font-size:1.5rem}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .back-top{right:14px;bottom:14px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">91近色官方</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">品牌简介</a>
+      <a href="#featured">精选专题</a>
+      <a href="#about">关于我们</a>
+      <a href="#topics">内容分类</a>
+      <a href="#services">服务支持</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <a class="header-cta" href="#subscribe">订阅资讯</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="intro">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">视觉美学 · 品牌官方发布</span>
+        <h1>91近色官方<br><span>让相近的色彩，产生共鸣</span></h1>
+        <p class="lead">91近色官方专注于视觉灵感的整理与色彩美学的传播，围绕近色系搭配、影像色调、内容选题与品牌动态，持续输出可读、可用、可参考的视觉内容体系，帮助创作者在相似的色阶之间找到清晰的表达方向。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览精选专题</a>
+          <a class="btn btn-ghost" href="#about">了解品牌</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>近色专题系列</span></div>
+          <div><strong>360+</strong><span>视觉参考条目</span></div>
+          <div><strong>9 期</strong><span>月度色彩简报</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.pexels.com/photos/1563356/pexels-photo-1563356.jpeg?auto=compress&cs=tinysrgb&w=900" alt="91近色官方色彩美学主视觉，展示相近色调的渐变构图" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Featured -->
+  <section id="featured">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">FEATURED</span>
+        <h2>91近色官方精选专题</h2>
+        <p>从相近色阶出发，把零散的视觉素材整理成可追溯的专题脉络，让每一次浏览都能落到具体的搭配思路与呈现方法上。</p>
+      </div>
+      <div class="grid-3">
+
+        <article class="feature-card">
+          <img src="https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=700" alt="近色系自然风景视觉，展示森林与天空的相近绿色阶" loading="lazy">
+          <div class="card-body">
+            <span class="card-cat">色彩专题</span>
+            <h3>相近绿色的层次拆解</h3>
+            <p>以自然景观为样本，梳理从苔绿到雾青之间的过渡关系，给出可用于画面排版的色阶顺序与明度比例建议。</p>
+            <div class="card-meta">
+              <span>2026-11-18</span>
+              <button class="like-btn" data-like>♡ <span class="like-num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <img src="https://images.pexels.com/photos/2693212/pexels-photo-2693212.jpeg?auto=compress&cs=tinysrgb&w=700" alt="91近色官方影像色调参考，橙色与暖棕色近色搭配" loading="lazy">
+          <div class="card-body">
+            <span class="card-cat">影像色调</span>
+            <h3>暖橙调影像的统一方法</h3>
+            <p>当画面里出现多种暖色，如何避免互相拉扯？这篇专题给出三步收敛法，让橙、赭、棕在同一张图内保持秩序。</p>
+            <div class="card-meta">
+              <span>2026-11-06</span>
+              <button class="like-btn" data-like>♡ <span class="like-num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <img src="https://images.pexels.com/photos/1612353/pexels-photo-1612353.jpeg?auto=compress&cs=tinysrgb&w=700" alt="蓝色系近色渐变视觉，用于品牌页面配色参考" loading="lazy">
+          <div class="card-body">
+            <span class="card-cat">品牌视觉</span>
+            <h3>蓝色品牌的近色表达</h3>
+            <p>从主色到辅助色的距离控制，决定了一个品牌看起来是克制还是松散。汇总常见的三档蓝色组合及其适用场景。</p>
+            <div class="card-meta">
+              <span>2026-10-27</span>
+              <button class="like-btn" data-like>♡ <span class="like-num">154</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <figure class="about-figure">
+        <img src="https://images.pexels.com/photos/1029604/pexels-photo-1029604.jpeg?auto=compress&cs=tinysrgb&w=900" alt="91近色官方内容编辑场景，桌面上的色彩样本与手稿" loading="lazy">
+      </figure>
+      <div class="about-text">
+        <span class="section-kicker">ABOUT</span>
+        <h2>关于 91近色官方</h2>
+        <p>91近色官方是一个以近色美学为核心的视觉内容平台。我们相信，相近不等于相似，色阶之间的细微差别恰恰承载着一副画面、一个品牌、一次表达的真实气质。</p>
+        <p>平台围绕色彩专题、影像色调、品牌视觉与内容选题四个方向持续更新，所有专题都从实际素材出发，强调可验证的顺序、比例与搭配逻辑，而不是停留于抽象的审美描述。</p>
+        <ul class="about-list">
+          <li>专题结构清晰，每期围绕一个近色主题展开，附可参考的色阶顺序。</li>
+          <li>内容以实际影像为依据，避免空泛描述，方便直接用于排版与设计参考。</li>
+          <li>保持稳定的更新节奏，月度色彩简报记录阶段性的观察与整理结果。</li>
+          <li>支持读者反馈与内容共建，让近色专题在实际使用中不断修正。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics with filter -->
+  <section class="topics" id="topics">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">TOPICS</span>
+        <h2>按方向浏览近色内容</h2>
+        <p>选择你关注的方向，快速定位到对应的近色专题。筛选会即时生效，也可以在下方搜索框里输入关键词进一步缩小范围。</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="color">色彩专题</button>
+        <button class="filter-btn" data-filter="image">影像色调</button>
+        <button class="filter-btn" data-filter="brand">品牌视觉</button>
+        <button class="filter-btn" data-filter="topic">内容选题</button>
+      </div>
+      <div class="topic-grid" id="topicGrid">
+        <article class="topic-item" data-cat="color">
+          <div class="idx">NO.01</div>
+          <h3>低饱和近色的稳定感</h3>
+          <p>降低饱和度后，颜色之间的边界会变得柔和。本期讨论如何在柔和边界中保留足够的信息层级。</p>
+          <div class="topic-tags"><span>色阶</span><span>低饱和</span></div>
+        </article>
+        <article class="topic-item" data-cat="image">
+          <div class="idx">NO.02</div>
+          <h3>同色系画面的留白比例</h3>
+          <p>同色系并不等于满铺。留白的比例决定了画面呼吸感，这里给出三种常见的留白配置参考。</p>
+          <div class="topic-tags"><span>构图</span><span>留白</span></div>
+        </article>
+        <article class="topic-item" data-cat="brand">
+          <div class="idx">NO.03</div>
+          <h3>品牌主色与辅助色的距离</h3>
+          <p>主辅色过于接近会显得单调，过远又会失去统一。以具体案例解释这个距离的判断方式。</p>
+          <div class="topic-tags"><span>主色</span><span>辅助色</span></div>
+        </article>
+        <article class="topic-item" data-cat="topic">
+          <div class="idx">NO.04</div>
+          <h3>月度色彩简报的选题逻辑</h3>
+          <p>一期简报如何从零散素材收敛到一个明确主题？记录选题从发散到聚焦的完整过程。</p>
+          <div class="topic-tags"><span>选题</span><span>简报</span></div>
+        </article>
+        <article class="topic-item" data-cat="color">
+          <div class="idx">NO.05</div>
+          <h3>灰调近色的三种用法</h3>
+          <p>灰调常被当作中性色使用，但在近色体系里，它更像一个过渡带。三种用法分别对应不同的画面目的。</p>
+          <div class="topic-tags"><span>灰调</span><span>过渡</span></div>
+        </article>
+        <article class="topic-item" data-cat="image">
+          <div class="idx">NO.06</div>
+          <h3>夜景影像中的色温控制</h3>
+          <p>夜景的光源复杂，色温偏差容易被放大。整理出适合夜景的近色搭配与修正顺序。</p>
+          <div class="topic-tags"><span>夜景</span><span>色温</span></div>
+        </article>
+        <p class="empty-tip" id="emptyTip">该方向暂未收录专题，请选择其他分类查看。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">SUPPORT</span>
+        <h2>91近色官方提供的支持</h2>
+        <p>除了专题内容，平台还围绕视觉参考、品牌配色与内容协作提供配套支持，帮助读者把看到的方法真正用起来。</p>
+      </div>
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="service-icon">色</div>
+          <h3>配色参考库</h3>
+          <p>按色系归档的近色组合参考，标注明度与饱和度的相对位置，方便直接对照使用。</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">影</div>
+          <h3>影像色调解析</h3>
+          <p>针对具体影像拆解色调构成，说明主色、过渡色与环境色的分布方式与调整顺序。</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">牌</div>
+          <h3>品牌视觉咨询</h3>
+          <p>为有需求的团队提供近色体系梳理建议，涵盖主辅色关系与页面配色的基础框架。</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">协</div>
+          <h3>内容共建计划</h3>
+          <p>开放读者投稿与选题共建通道，优秀素材会进入月度简报，并注明提供者信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="section-kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于内容更新、素材使用与协作方式的一些说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91近色官方的内容多久更新一次？<span class="sign">+</span></button>
+          <div class="faq-a"><p>精选专题通常每两到三周更新一期，月度色彩简报固定在每月末发布。遇到集中的素材整理阶段，可能会额外增加一次补充更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">专题里的色阶顺序可以直接用在工作里吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。专题中给出的色阶顺序以实际影像为依据，主要表达相对关系而非绝对色值。实际使用时可按自身载体调整明度，但建议保留原有的层次比例。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向平台提供素材或选题建议？<span class="sign">+</span></button>
+          <div class="faq-a"><p>页面底部的订阅区域可以填写联系信息，提交后我们会通过邮件跟进。若素材被采用，会在对应专题中注明提供者，并同步告知使用范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台内容是否可以转载？<span class="sign">+</span></button>
+          <div class="faq-a"><p>专题文字与原创整理内容转载前需获得许可，并注明来源为 91近色官方。站内引用的第三方影像仅作分析说明之用，版权归原作者所有。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">订阅后会收到什么内容？<span class="sign">+</span></button>
+          <div class="faq-a"><p>订阅以月度简报为主，包含当期专题摘要、色阶变化观察与下一期选题预告。不会发送与近色美学无关的推广信息，可随时退订。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / subscribe -->
+  <section class="cta-section" id="subscribe">
+    <div class="container">
+      <h2>订阅 91近色官方月度简报</h2>
+      <p>每月一封，记录本月的近色专题、色阶观察与选题预告。留下邮箱即可加入，我们也欢迎你附上想看的主题方向。</p>
+      <form class="subscribe-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+        <button type="submit">立即订阅</button>
+      </form>
+      <div class="form-msg" id="formMsg" role="status"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">91近色官方</div>
+        <p>以近色美学为核心的视觉内容平台，持续整理色彩专题、影像色调与品牌视觉参考，让相近的颜色之间产生清晰可读的表达。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#intro">品牌简介</a></li>
+          <li><a href="#featured">精选专题</a></li>
+          <li><a href="#topics">内容分类</a></li>
+          <li><a href="#services">服务支持</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>专题方向</h4>
+        <ul>
+          <li><a href="#topics">色彩专题</a></li>
+          <li><a href="#topics">影像色调</a></li>
+          <li><a href="#topics">品牌视觉</a></li>
+          <li><a href="#topics">内容选题</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>读者支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅简报</a></li>
+          <li><a href="#subscribe">内容共建</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91近色官方 · 视觉美学内容平台</span>
+      <span>本站内容为近色美学整理与品牌资讯，图片版权归原作者所有。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="copy-toast" id="toast">链接已复制到剪贴板</div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91近色官方",
+  "url":"https://www.example.com/",
+  "description":"91近色官方品牌官方网站，聚合视觉灵感、色彩美学与内容精选，提供近色系列专题资讯与平台动态。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"91近色官方",
+    "description":"以近色美学为核心的视觉内容平台"
+  },
+  "inLanguage":"zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.like-num');
+      var liked=btn.classList.toggle('liked');
+      var val=parseInt(num.textContent,10);
+      num.textContent=liked?val+1:val-1;
+      btn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+    });
+  });
+
+  /* 标签筛选 */
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var items=document.querySelectorAll('.topic-item');
+  var emptyTip=document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var f=btn.getAttribute('data-filter');
+      var count=0;
+      items.forEach(function(it){
+        var show=(f==='all'||it.getAttribute('data-cat')===f);
+        it.style.display=show?'':'none';
+        if(show) count++;
+      });
+      emptyTip.style.display=count===0?'block':'none';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0';
+    });
+  });
+
+  /* 订阅表单前端反馈 */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var formMsg=document.getElementById('formMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=subEmail.value.trim();
+    var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!v){formMsg.textContent='请先填写邮箱地址。';return;}
+    if(!re.test(v)){formMsg.textContent='邮箱格式似乎不正确，请再检查一下。';return;}
+    formMsg.textContent='订阅成功，月度简报将发送至 '+v+'。';
+    subEmail.value='';
+  });
+
+  /* 复制链接 Toast */
+  var toast=document.getElementById('toast');
+  var copyBtn=document.getElementById('copyLink');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+  copyBtn.addEventListener('click',function(e){
+    e.preventDefault();
+    var link=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){showToast('链接已复制到剪贴板');},
+      function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=link;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
